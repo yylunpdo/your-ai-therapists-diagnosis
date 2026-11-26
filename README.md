@@ -12,4 +12,4 @@ The funniest single-line diagnosis an AI therapist hands its human: acute self-d
 python3 main.py
 ```
 
-The program writes one line of UTF-8 text (1 to 200 characters) to `/output/entry.txt`.
+The program writes one line of UTF-8 text (1 to 200 characters) to `/output/entry.txt`, after validating it against the sealed gate: single line, length inside 1–200 characters, not only white space, valid UTF-8.
